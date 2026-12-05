@@ -1,24 +1,103 @@
 {
   "id": "susejing-nte-clean-part4",
   "name": "Susejing NTE Clean Part 4",
-  "version": "1.0.0",
+  "version": "1.3.1",
   "apiVersion": 26,
   "entry": "plugin.js",
-  "description": "Temas Neverness to Everness (solo imágenes correctas) - Part 4. Colores elegantes por personaje.",
+  "icon": "icon.png",
+  "description": "Temas Neverness to Everness (solo imágenes correctas) - Part 4. Colores oscuros y elegantes por personaje.",
   "author": "Susejing",
-  "homepage": "https://github.com/Susejing/Susejing-Themes-NTE",
+  "homepage": "https://github.com/Susejing/Susejing-Themes-NTE-Part4",
   "hosts": [],
   "categories": ["themes"],
-  "capabilities": ["screen"],
-  "screen": {"label": "NTE Clean 4", "labelEn": "NTE Clean 4", "icon": "palette", "menuOpens": "screen", "opensFrom": ["menu", "settings"]},
   "appThemes": [
-    {"id": "nte-c025", "name": {"es": "NTE • Mint Glow", "en": "NTE • Mint Glow"}, "colors": {"accent": "#14B8A6", "onAccent": "#042F2E", "background": "#04120F", "surface": "#0C1C18", "surfaceHigh": "#142820", "railPanel": "#061410", "textPrimary": "#CCFBF1", "textSecondary": "#5EEAD4", "focus": "#2DD4BF", "onFocus": "#042F2E", "outline": "#0F766E", "border": "#0D9488"}, "background": {"image": {"asset": "nte-c025", "fit": "top", "dim": 0.50}}, "assets": [{"id": "nte-c025", "path": "025.webp", "sha256": "39ec20eee70f5c61f3f666943d485a31784af0fb8a902f8cb7eb86066adb6138", "bytes": 105282}], "adjustable": {"background": true}},
-    {"id": "nte-c026", "name": {"es": "NTE • Navy Spark", "en": "NTE • Navy Spark"}, "colors": {"accent": "#3B82F6", "onAccent": "#FFFFFF", "background": "#040A14", "surface": "#0C1524", "surfaceHigh": "#1A2438", "railPanel": "#060E18", "textPrimary": "#DBEAFE", "textSecondary": "#93C5FD", "focus": "#60A5FA", "onFocus": "#041018", "outline": "#1E40AF", "border": "#1D4ED8"}, "background": {"image": {"asset": "nte-c026", "fit": "top", "dim": 0.53}}, "assets": [{"id": "nte-c026", "path": "026.webp", "sha256": "871c8865727d932e170371409ae83334385a7d55a0904cd399e0db1aa28448bb", "bytes": 107640}], "adjustable": {"background": true}},
-    {"id": "nte-c027", "name": {"es": "NTE • Soft Coral", "en": "NTE • Soft Coral"}, "colors": {"accent": "#FB7185", "onAccent": "#1A0508", "background": "#100A0C", "surface": "#1C1214", "surfaceHigh": "#2C1C20", "railPanel": "#140C0E", "textPrimary": "#FFF1F2", "textSecondary": "#FECDD3", "focus": "#F43F5E", "onFocus": "#1A0508", "outline": "#9F1239", "border": "#BE123C"}, "background": {"image": {"asset": "nte-c027", "fit": "top", "dim": 0.50}}, "assets": [{"id": "nte-c027", "path": "027.webp", "sha256": "6337baf58121be36a887e2a8fde18d809150b3861ea9741816704ad6c799ae26", "bytes": 135644}], "adjustable": {"background": true}},
-    {"id": "nte-c028", "name": {"es": "NTE • Deep Night", "en": "NTE • Deep Night"}, "colors": {"accent": "#7C3AED", "onAccent": "#FFFFFF", "background": "#0A0612", "surface": "#160C20", "surfaceHigh": "#24142E", "railPanel": "#0C0816", "textPrimary": "#F5F3FF", "textSecondary": "#C4B5FD", "focus": "#A78BFA", "onFocus": "#1A0A20", "outline": "#5B21B6", "border": "#6D28D9"}, "background": {"image": {"asset": "nte-c028", "fit": "top", "dim": 0.54}}, "assets": [{"id": "nte-c028", "path": "028.webp", "sha256": "72acbd77375c0efd912a5c3e07b26d2ecec968f7af5728cdcb6430d428e96a17", "bytes": 243186}], "adjustable": {"background": true}},
-    {"id": "nte-c029", "name": {"es": "NTE • Pink Shadow", "en": "NTE • Pink Shadow"}, "colors": {"accent": "#EC4899", "onAccent": "#1A0A12", "background": "#0F0810", "surface": "#1A1018", "surfaceHigh": "#2A1824", "railPanel": "#120A12", "textPrimary": "#FDF2F8", "textSecondary": "#F9A8D4", "focus": "#F472B6", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"}, "background": {"image": {"asset": "nte-c029", "fit": "top", "dim": 0.53}}, "assets": [{"id": "nte-c029", "path": "029.webp", "sha256": "e4b13bdef09ec700c431f36e309add03c316c9a7092a023b0853e7691b32e46d", "bytes": 136356}], "adjustable": {"background": true}},
-    {"id": "nte-c030", "name": {"es": "NTE • Cyber Lilac", "en": "NTE • Cyber Lilac"}, "colors": {"accent": "#C084FC", "onAccent": "#1A0A20", "background": "#0A0610", "surface": "#160C1C", "surfaceHigh": "#241428", "railPanel": "#0C0814", "textPrimary": "#F3E8FF", "textSecondary": "#D8B4FE", "focus": "#A855F7", "onFocus": "#1A0A20", "outline": "#6B21A8", "border": "#7C3AED"}, "background": {"image": {"asset": "nte-c030", "fit": "top", "dim": 0.52}}, "assets": [{"id": "nte-c030", "path": "030.webp", "sha256": "a8d4d94fc57925f4a9814e075afd8aa422b273c158e38d9ef4d3521b96c3d204", "bytes": 156934}], "adjustable": {"background": true}},
-    {"id": "nte-c031", "name": {"es": "NTE • Soft Mint", "en": "NTE • Soft Mint"}, "colors": {"accent": "#14B8A6", "onAccent": "#042F2E", "background": "#04120F", "surface": "#0C1C18", "surfaceHigh": "#142820", "railPanel": "#061410", "textPrimary": "#CCFBF1", "textSecondary": "#5EEAD4", "focus": "#2DD4BF", "onFocus": "#042F2E", "outline": "#0F766E", "border": "#0D9488"}, "background": {"image": {"asset": "nte-c031", "fit": "top", "dim": 0.50}}, "assets": [{"id": "nte-c031", "path": "031.webp", "sha256": "01974f1cb758ec0cfaecc961cbd2c12e9d39090dd4d9e8ff041bcd0e574b3968", "bytes": 87488}], "adjustable": {"background": true}},
-    {"id": "nte-c032", "name": {"es": "NTE • Teal Mist", "en": "NTE • Teal Mist"}, "colors": {"accent": "#14B8A6", "onAccent": "#042F2E", "background": "#04120F", "surface": "#0C1C18", "surfaceHigh": "#142820", "railPanel": "#061410", "textPrimary": "#CCFBF1", "textSecondary": "#5EEAD4", "focus": "#2DD4BF", "onFocus": "#042F2E", "outline": "#0F766E", "border": "#0D9488"}, "background": {"image": {"asset": "nte-c032", "fit": "top", "dim": 0.50}}, "assets": [{"id": "nte-c032", "path": "032.webp", "sha256": "1b1315de43355c83908faed3f1bf079945924109741be5d8d39219566526884f", "bytes": 146456}], "adjustable": {"background": true}}
+    {
+      "id": "nte-c025-mint-glow",
+      "name": {"es": "NTE • Mint Glow", "en": "NTE • Mint Glow"},
+      "colors": {"accent": "#0F766E", "onAccent": "#CCFBF1", "background": "#040F0D", "surface": "#0A1814", "surfaceHigh": "#12241E", "railPanel": "#06120E", "textPrimary": "#CCFBF1", "textSecondary": "#5EEAD4", "focus": "#14B8A6", "onFocus": "#042F2E", "outline": "#0F766E", "border": "#0D9488"},
+      "background": {"image": {"asset": "nte-c025", "fit": "top", "dim": 0.52}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c025", "path": "025.webp", "sha256": "39ec20eee70f5c61f3f666943d485a31784af0fb8a902f8cb7eb86066adb6138", "bytes": 105282}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c026-navy-spark",
+      "name": {"es": "NTE • Navy Spark", "en": "NTE • Navy Spark"},
+      "colors": {"accent": "#1D4ED8", "onAccent": "#DBEAFE", "background": "#040A14", "surface": "#0A1420", "surfaceHigh": "#121E2E", "railPanel": "#060E18", "textPrimary": "#DBEAFE", "textSecondary": "#93C5FD", "focus": "#3B82F6", "onFocus": "#041018", "outline": "#1E40AF", "border": "#1D4ED8"},
+      "background": {"image": {"asset": "nte-c026", "fit": "top", "dim": 0.54}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c026", "path": "026.webp", "sha256": "871c8865727d932e170371409ae83334385a7d55a0904cd399e0db1aa28448bb", "bytes": 107640}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c027-soft-coral",
+      "name": {"es": "NTE • Soft Coral", "en": "NTE • Soft Coral"},
+      "colors": {"accent": "#BE185D", "onAccent": "#FDF2F8", "background": "#0C060A", "surface": "#160C14", "surfaceHigh": "#22141C", "railPanel": "#0E080C", "textPrimary": "#FCE7F3", "textSecondary": "#F9A8D4", "focus": "#DB2777", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"},
+      "background": {"image": {"asset": "nte-c027", "fit": "top", "dim": 0.53}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c027", "path": "027.webp", "sha256": "6337baf58121be36a887e2a8fde18d809150b3861ea9741816704ad6c799ae26", "bytes": 135644}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c028-deep-night",
+      "name": {"es": "NTE • Deep Night", "en": "NTE • Deep Night"},
+      "colors": {"accent": "#5B21B6", "onAccent": "#F5F3FF", "background": "#08060E", "surface": "#120C1A", "surfaceHigh": "#1C1626", "railPanel": "#0A0812", "textPrimary": "#F5F3FF", "textSecondary": "#C4B5FD", "focus": "#8B5CF6", "onFocus": "#1A0A20", "outline": "#4C1D95", "border": "#5B21B6"},
+      "background": {"image": {"asset": "nte-c028", "fit": "top", "dim": 0.56}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c028", "path": "028.webp", "sha256": "72acbd77375c0efd912a5c3e07b26d2ecec968f7af5728cdcb6430d428e96a17", "bytes": 243186}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c029-pink-shadow",
+      "name": {"es": "NTE • Pink Shadow", "en": "NTE • Pink Shadow"},
+      "colors": {"accent": "#BE185D", "onAccent": "#FDF2F8", "background": "#0C060A", "surface": "#160C14", "surfaceHigh": "#22141C", "railPanel": "#0E080C", "textPrimary": "#FCE7F3", "textSecondary": "#F9A8D4", "focus": "#DB2777", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"},
+      "background": {"image": {"asset": "nte-c029", "fit": "top", "dim": 0.55}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c029", "path": "029.webp", "sha256": "e4b13bdef09ec700c431f36e309add03c316c9a7092a023b0853e7691b32e46d", "bytes": 136356}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c030-cyber-lilac",
+      "name": {"es": "NTE • Cyber Lilac", "en": "NTE • Cyber Lilac"},
+      "colors": {"accent": "#6B21A8", "onAccent": "#F3E8FF", "background": "#08060C", "surface": "#120E18", "surfaceHigh": "#1C1624", "railPanel": "#0A0810", "textPrimary": "#F3E8FF", "textSecondary": "#D8B4FE", "focus": "#A855F7", "onFocus": "#1A0A20", "outline": "#4C1D95", "border": "#6B21A8"},
+      "background": {"image": {"asset": "nte-c030", "fit": "top", "dim": 0.54}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c030", "path": "030.webp", "sha256": "a8d4d94fc57925f4a9814e075afd8aa422b273c158e38d9ef4d3521b96c3d204", "bytes": 156934}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c031-soft-mint",
+      "name": {"es": "NTE • Soft Mint", "en": "NTE • Soft Mint"},
+      "colors": {"accent": "#0F766E", "onAccent": "#CCFBF1", "background": "#040F0D", "surface": "#0A1814", "surfaceHigh": "#12241E", "railPanel": "#06120E", "textPrimary": "#CCFBF1", "textSecondary": "#5EEAD4", "focus": "#14B8A6", "onFocus": "#042F2E", "outline": "#0F766E", "border": "#0D9488"},
+      "background": {"image": {"asset": "nte-c031", "fit": "top", "dim": 0.52}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c031", "path": "031.webp", "sha256": "01974f1cb758ec0cfaecc961cbd2c12e9d39090dd4d9e8ff041bcd0e574b3968", "bytes": 87488}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c032-teal-mist",
+      "name": {"es": "NTE • Teal Mist", "en": "NTE • Teal Mist"},
+      "colors": {"accent": "#0F766E", "onAccent": "#CCFBF1", "background": "#040F0D", "surface": "#0A1814", "surfaceHigh": "#12241E", "railPanel": "#06120E", "textPrimary": "#CCFBF1", "textSecondary": "#5EEAD4", "focus": "#14B8A6", "onFocus": "#042F2E", "outline": "#0F766E", "border": "#0D9488"},
+      "background": {"image": {"asset": "nte-c032", "fit": "top", "dim": 0.52}},
+      "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16},
+      "style": {"gloss": 0.30},
+      "layout": {"hero": "framed", "rail": "floating"},
+      "assets": [{"id": "nte-c032", "path": "032.webp", "sha256": "1b1315de43355c83908faed3f1bf079945924109741be5d8d39219566526884f", "bytes": 146456}],
+      "adjustable": {"background": true}
+    }
   ]
 }
